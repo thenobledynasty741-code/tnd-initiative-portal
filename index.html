@@ -1,0 +1,253 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TND | Nigerian Initiative</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;font-family:Arial,sans-serif;background:#f7f9f7;color:#17251d}
+
+header{background:#092e25;color:white;padding:22px 18px}
+
+.brand{font-size:23px;font-weight:bold;letter-spacing:1px}
+
+header p{color:#e4c66c;font-size:13px}
+
+.hero{padding:55px 22px;background:#103d30;color:white;text-align:center}
+
+.hero h1{font-size:34px;line-height:1.2}
+
+.hero p{line-height:1.7;color:#e3eee8}
+
+.gold{color:#e6c66a}
+
+.btn{display:inline-block;background:#20b85a;color:white;padding:16px 28px;border:0;border-radius:9px;font-weight:bold;text-decoration:none;font-size:16px}
+
+section{padding:35px 20px;max-width:750px;margin:auto}
+
+h2{color:#174b37}
+
+.card{background:white;padding:22px;border-radius:14px;margin:18px 0;box-shadow:0 3px 15px #0000000c}
+
+label{display:block;margin:17px 0 7px;font-weight:bold}
+
+input,select,textarea{width:100%;padding:14px;border:1px solid #ccd6cf;border-radius:8px;font-size:16px;background:white}
+
+.progress{height:10px;background:#e4e9e5;border-radius:20px;overflow:hidden}
+
+#progressFill{height:100%;width:0;background:#20b85a;transition:.3s}
+
+.small{font-size:13px;color:#647269}
+
+footer{background:#092e25;color:white;padding:28px;text-align:center}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="brand">THE NOBLE DYNASTY</div>
+
+<p>TND | INDEPENDENT INITIATIVE SPONSOR</p>
+
+</header>
+
+<div class="hero">
+
+<p class="gold"><b>AN INITIATIVE SPONSORED BY TND</b></p>
+
+<h1>Opportunities Begin With <span class="gold">You.</span></h1>
+
+<p>Welcome to the official information and application portal for the TND-sponsored initiative.</p>
+
+<a class="btn" href="#application">APPLY NOW</a>
+
+</div>
+
+<section>
+
+<div class="card">
+
+<h2>About This Initiative</h2>
+
+<p>THE NOBLE DYNASTY (TND) supports this independent initiative to create opportunities and provide assistance to eligible Nigerians.</p>
+
+<p class="small">This is an independent TND-sponsored initiative, not a government programme.</p>
+
+</div>
+
+<div class="card">
+
+<h2>How It Works</h2>
+
+<p>01 — Read the eligibility information.</p>
+
+<p>02 — Complete the application form.</p>
+
+<p>03 — Receive application confirmation.</p>
+
+<p>04 — Await review and further communication.</p>
+
+</div>
+
+</section>
+
+<section id="application">
+
+<div class="card">
+
+<h2>Application Form</h2>
+
+<p>Complete the fields below to prepare your application.</p>
+
+<label>Application progress</label>
+
+<div class="progress"><div id="progressFill"></div></div>
+
+<p id="progressText" class="small">0% completed</p>
+
+<form id="applicationForm">
+
+<label>Full name</label>
+
+<input name="name" required placeholder="Enter your full name">
+
+<label>Phone number</label>
+
+<input name="phone" type="tel" required placeholder="Enter your phone number">
+
+<label>State of residence</label>
+
+<select name="state" required>
+
+<option value="">Select your state</option>
+
+<option>Abia</option><option>Adamawa</option>
+
+<option>Akwa Ibom</option><option>Anambra</option>
+
+<option>Bauchi</option><option>Bayelsa</option>
+
+<option>Benue</option><option>Borno</option>
+
+<option>Cross River</option><option>Delta</option>
+
+<option>Ebonyi</option><option>Edo</option>
+
+<option>Ekiti</option><option>Enugu</option>
+
+<option>Gombe</option><option>Imo</option>
+
+<option>Jigawa</option><option>Kaduna</option>
+
+<option>Kano</option><option>Katsina</option>
+
+<option>Kebbi</option><option>Kogi</option>
+
+<option>Kwara</option><option>Lagos</option>
+
+<option>Nasarawa</option><option>Niger</option>
+
+<option>Ogun</option><option>Ondo</option>
+
+<option>Osun</option><option>Oyo</option>
+
+<option>Plateau</option><option>Rivers</option>
+
+<option>Sokoto</option><option>Taraba</option>
+
+<option>Yobe</option><option>Zamfara</option>
+
+<option>Federal Capital Territory (FCT)</option>
+
+</select>
+
+<label>Age</label>
+
+<input name="age" type="number" min="18" required placeholder="Enter your age">
+
+<label>Occupation</label>
+
+<select name="occupation" required>
+
+<option value="">Select occupation</option>
+
+<option>Employed</option>
+
+<option>Self-employed</option>
+
+<option>Student</option>
+
+<option>Unemployed</option>
+
+<option>Other</option>
+
+</select>
+
+<label>Why are you interested?</label>
+
+<textarea name="reason" rows="4" required placeholder="Tell us briefly"></textarea>
+
+<p class="small">Your information must only be submitted after the secure application system and privacy notice are connected.</p>
+
+<button class="btn" type="submit" disabled style="opacity:.55">APPLICATION SYSTEM NOT YET CONNECTED</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>THE NOBLE DYNASTY (TND)</h3>
+
+<p>An independent initiative sponsor.</p>
+
+<p class="small">Official TND communication channels will be published here.</p>
+
+</footer>
+
+<script>
+
+const form=document.getElementById('applicationForm');
+
+const fields=[...form.querySelectorAll('input,select,textarea')];
+
+function updateProgress(){
+
+const filled=fields.filter(f=>f.value.trim()!=='').length;
+
+const percent=Math.round(filled/fields.length*100);
+
+document.getElementById('progressFill').style.width=percent+'%';
+
+document.getElementById('progressText').textContent=percent+'% completed';
+
+}
+
+fields.forEach(f=>f.addEventListener('input',updateProgress));
+
+fields.forEach(f=>f.addEventListener('change',updateProgress));
+
+form.addEventListener('submit',e=>e.preventDefault());
+
+</script>
+
+</body>
+
+</html>
